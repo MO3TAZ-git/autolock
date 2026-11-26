@@ -53,6 +53,10 @@ public class VehiculeServiceImplimentation implements IVehiculeService {
         vehicule.getEquipements().remove(equipement);
         VehiculeRepository.save(vehicule);
     }
+    public List<Vehicule> getVehiculesByMarque(String marque){
+        return VehiculeRepository.findByMarque(marque);
+
+    }
 
 
 
