@@ -13,4 +13,6 @@ public interface IEmployeService {
     public Employe modifierEmploye(Employe a);
 
     public void removeEmploye(Long id);
+    public void desaffecterEmploye(Long idEmploye);
+    public Employe affecterEmploye(Long idEmploye, Long idAgence);
 }

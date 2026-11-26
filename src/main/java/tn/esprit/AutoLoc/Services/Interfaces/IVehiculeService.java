@@ -14,5 +14,8 @@ public interface IVehiculeService {
     public Vehicule modifierVehicule(Vehicule a);
 
     public void removeVehicule(Long id);
-    
-}
+    public Vehicule affecterVehicule(Long idVehicule, Long idAgence);
+    public Vehicule affecterEquipement(Long idVehicule, Long idEquipement);
+    public void desaffecterEquipement(Long idVehicule, Long idEquipement);
+
+    }

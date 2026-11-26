@@ -31,4 +31,19 @@ public class VehiculeController {
     public void supprimerVehicule(@PathVariable("id") Long idVehicule) {
         vehiculeService.removeVehicule(idVehicule);
     }
+    @PutMapping("/affecterVehicule_Agence/{idVehicule}/{idAgence}")
+    public Vehicule affecterVehicule(@PathVariable Long idVehicule,@PathVariable Long idAgence){
+        return vehiculeService.affecterVehicule(idVehicule,idAgence);
+    }
+    @PutMapping("affecterVehicule_Equipement/{idVehicule}/{idEquipement}")
+    public Vehicule affecterEquipement(@PathVariable Long idVehicule,@PathVariable Long idEquipement){
+        return vehiculeService.affecterEquipement(idVehicule,idEquipement);
+    }
+
+    @PutMapping("/desafeceterVehicule_Equipement/{idVehicule}/{idEquipement}")
+    public void desaffecterEquipement(@PathVariable Long idVehicule,@PathVariable Long idEquipement){
+        vehiculeService.desaffecterEquipement(idVehicule,idEquipement);
+    }
+
+
 }
